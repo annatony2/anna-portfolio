@@ -1,0 +1,26 @@
+.resume-panel {
+  padding: var(--space-xl);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-lg);
+  flex-wrap: wrap;
+  background: linear-gradient(120deg, rgba(108, 99, 255, 0.08), rgba(0, 217, 245, 0.06));
+}
+
+.resume-text .section-title,
+.resume-text .section-eyebrow {
+  margin-bottom: var(--space-xs);
+}
+
+.resume-btn {
+  flex-shrink: 0;
+}
+
+@media (max-width: 640px) {
+  .resume-panel {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: var(--space-lg);
+  }
+}

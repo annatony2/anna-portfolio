@@ -1,0 +1,22 @@
+/* App-level layout tweaks that don't belong to any single section */
+
+main {
+  position: relative;
+  z-index: 1;
+}
+
+.about,
+.resume {
+  background: transparent;
+}
+
+.skills,
+.contact {
+  position: relative;
+}
+
+/* Subtle section dividers so long single-page scroll still reads as
+   distinct chapters without hard lines */
+.section + .section {
+  border-top: 1px solid rgba(255, 255, 255, 0.04);
+}
